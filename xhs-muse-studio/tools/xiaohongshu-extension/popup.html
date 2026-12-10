@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小红书笔记导出</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="extract-note.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>小红书笔记导出</h1>
+    <p class="hint">请打开一条公开笔记。预览后可以选择要随笔记导出的图片链接。</p>
+    <button id="preview-button" type="button">预览当前笔记</button>
+    <p id="status" role="status" hidden></p>
+    <section id="preview" aria-label="笔记预览" hidden>
+      <p id="source-url" class="source"></p>
+      <h2 id="note-title" hidden></h2>
+      <p id="note-author" class="hint" hidden></p>
+      <p id="note-body" class="note-body" hidden></p>
+      <p id="note-tags" class="tags" hidden></p>
+      <fieldset id="images" hidden>
+        <legend>随笔记导出的图片链接</legend>
+        <div id="image-options"></div>
+      </fieldset>
+      <button id="export-button" type="button">导出 JSON</button>
+    </section>
+  </main>
+</body>
+</html>

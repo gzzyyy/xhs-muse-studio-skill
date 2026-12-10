@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Muse Studio 小红书笔记导出",
+  "version": "1.0.0",
+  "description": "预览和导出当前打开的公开小红书笔记，供 Muse Studio 本地导入。",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "导出当前小红书笔记",
+    "default_popup": "popup.html"
+  }
+}

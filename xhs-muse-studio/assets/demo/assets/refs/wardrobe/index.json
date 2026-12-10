@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "uid": "demo-night-blue",
+      "category": "连衣裙",
+      "status": "demo",
+      "relative_path": "连衣裙/night-blue.jpg",
+      "width": 1080,
+      "height": 1440,
+      "section": "main",
+      "product": {
+        "item_id": "demo-night-blue",
+        "title": "深蓝一字肩性感连衣裙"
+      }
+    },
+    {
+      "uid": "demo-plum",
+      "category": "连衣裙",
+      "status": "demo",
+      "relative_path": "连衣裙/plum.jpg",
+      "width": 1080,
+      "height": 1440,
+      "section": "main",
+      "product": {
+        "item_id": "demo-plum",
+        "title": "玫紫复古性感连衣裙"
+      }
+    }
+  ]
+}

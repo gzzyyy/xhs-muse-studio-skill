@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+xhs-workspace/
+studio-workspace/
+work/
+/workspace/
+*.db
+*.db-shm
+*.db-wal
+*.onnx

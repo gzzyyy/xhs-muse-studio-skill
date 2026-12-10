@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>商品图导入</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <header>
+      <h1>商品图导入</h1>
+      <button id="preview" type="button">预览当前页</button>
+    </header>
+
+    <p id="status" role="status">打开淘宝、天猫或 1688 商品详情页，再点击预览。</p>
+
+    <main id="product" hidden>
+      <h2 id="product-title"></h2>
+      <p id="product-meta" hidden></p>
+      <p id="source-url"></p>
+
+      <div id="selection" hidden>
+        <div class="selection-bar">
+          <span id="count" role="status"></span>
+          <div class="selection-actions">
+            <button id="select-all" type="button">全选</button>
+            <button id="clear" type="button">清空</button>
+          </div>
+        </div>
+        <div id="images" aria-label="商品图片"></div>
+        <button id="export" class="primary" type="button" disabled>导出所选图片的清单</button>
+      </div>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

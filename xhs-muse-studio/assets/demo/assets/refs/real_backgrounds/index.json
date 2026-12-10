@@ -1,0 +1,46 @@
+{
+  "locations": [
+    {
+      "id": "demo-bench",
+      "location": "示例布艺沙发室内",
+      "category": "cafe_indoor",
+      "views": [
+        {
+          "path": "cafe_indoor/demo-bench.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "overcast",
+          "light_direction": "画面左侧窗光",
+          "source_type": "ai",
+          "anchors": [
+            "none",
+            "chair_seat",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "demo-window",
+      "location": "示例暖灰窗角室内",
+      "category": "cafe_indoor",
+      "views": [
+        {
+          "path": "cafe_indoor/demo-window.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "overcast",
+          "light_direction": "画面左侧窗光",
+          "source_type": "ai",
+          "anchors": [
+            "none",
+            "window_sill",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    }
+  ]
+}

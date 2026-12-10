@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "小红书工作室 · 商品图导入",
+  "version": "1.0.0",
+  "description": "预览当前淘宝、天猫或 1688 商品页的图片，并导出选中的链接。",
+  "action": {
+    "default_title": "商品图导入",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "scripting"],
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; style-src 'self'; img-src https://alicdn.com https://*.alicdn.com https://tbcdn.cn https://*.tbcdn.cn https://taobaocdn.com https://*.taobaocdn.com; object-src 'none'; base-uri 'none'; form-action 'none'"
+  }
+}
