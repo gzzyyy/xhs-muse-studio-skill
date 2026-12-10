@@ -2,7 +2,7 @@
 
 工作区保存 `assets/refs/characters`、`wardrobe`、`real_backgrounds`、`pose_library` 和可选的 `styles`、`props_scenes`。使用 `--workspace` 指向已有素材根目录。示例素材可以安装在单独的工作区演练。
 
-`init --starter` 将仓库自带的入门参图和索引安装到新工作区，包含可直接筛选的动作缩略图。
+默认在 `assets/starter-library/` 就地使用入门参图和索引。需要一份独立副本时，可运行 `python scripts/studio.py --workspace "<新工作区>" init --starter`，复制参图、索引和动作缩略图。
 
 ```powershell
 python scripts/studio.py --workspace "<素材工作区>" init

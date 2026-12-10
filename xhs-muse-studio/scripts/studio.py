@@ -17,16 +17,18 @@ from uuid import uuid4
 
 
 def initialize(args):
-    from workspace import REFS, REVIEW, SKILL_DIR, WORKSPACE
+    from workspace import REFS, REVIEW, STARTER_LIBRARY, WORKSPACE
 
     for directory in ("characters", "wardrobe", "real_backgrounds", "pose_library", "props_scenes"):
         (REFS / directory).mkdir(parents=True, exist_ok=True)
     REVIEW.mkdir(parents=True, exist_ok=True)
     seeded = []
-    if args.starter:
-        library = SKILL_DIR / "assets" / "starter-library"
+    if args.starter and WORKSPACE != STARTER_LIBRARY.resolve():
+        library = STARTER_LIBRARY
+        references = (library / "assets" / "refs").rglob("*")
+        thumbnails = (library / "data" / "pose_thumbs").glob("*")
         pending = []
-        for source in sorted(path for path in library.rglob("*") if path.is_file()):
+        for source in sorted(path for path in (*references, *thumbnails) if path.is_file()):
             relative = source.relative_to(library)
             target = WORKSPACE / relative
             if target.exists():
@@ -369,7 +371,7 @@ def create_parser():
     import media_jobs
 
     parser = argparse.ArgumentParser(description="小红书生图 Skill 的本地辅助脚本")
-    parser.add_argument("--workspace", type=Path, default=Path(os.environ.get("XHS_MUSE_STUDIO_WORKSPACE", "xhs-workspace")))
+    parser.add_argument("--workspace", type=Path, help="Workspace directory. Defaults to the bundled assets/starter-library directory.")
     commands = parser.add_subparsers(dest="command", required=True)
 
     def route(name, handler):
@@ -475,8 +477,11 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8")
     sys.stderr.reconfigure(encoding="utf-8")
     args = create_parser().parse_args()
-    args.workspace = args.workspace.expanduser().resolve()
-    os.environ["XHS_MUSE_STUDIO_WORKSPACE"] = str(args.workspace)
+    if args.workspace is not None:
+        os.environ["XHS_MUSE_STUDIO_WORKSPACE"] = str(args.workspace)
+    from workspace import WORKSPACE
+
+    args.workspace = WORKSPACE
     try:
         result = args.handler(args)
     except (OSError, ValueError, KeyError, TypeError, RuntimeError, sqlite3.Error) as error:

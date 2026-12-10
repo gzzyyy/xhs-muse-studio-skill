@@ -9,7 +9,8 @@ import sqlite3
 import tempfile
 
 SKILL_DIR = Path(__file__).resolve().parent.parent
-WORKSPACE = Path(os.environ.get("XHS_MUSE_STUDIO_WORKSPACE", Path.cwd() / "xhs-workspace")).expanduser().resolve()
+STARTER_LIBRARY = SKILL_DIR / "assets" / "starter-library"
+WORKSPACE = Path(os.environ.get("XHS_MUSE_STUDIO_WORKSPACE") or STARTER_LIBRARY).expanduser().resolve()
 REFS = WORKSPACE / "assets" / "refs"
 REVIEW = WORKSPACE / "queue" / "01_review"
 PLANS = WORKSPACE / "data" / "plans"

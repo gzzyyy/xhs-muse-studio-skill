@@ -9,3 +9,11 @@ work/
 *.db-shm
 *.db-wal
 *.onnx
+/xhs-muse-studio/assets/starter-library/queue/
+/xhs-muse-studio/assets/starter-library/notes/
+/xhs-muse-studio/assets/starter-library/data/*
+!/xhs-muse-studio/assets/starter-library/data/pose_thumbs/
+/xhs-muse-studio/assets/starter-library/data/pose_thumbs/batches/
+/xhs-muse-studio/assets/starter-library/data/pose_thumbs/sheets/
+/xhs-muse-studio/assets/starter-library/copy-rules.md
+/xhs-muse-studio/assets/starter-library/copy-limits.json

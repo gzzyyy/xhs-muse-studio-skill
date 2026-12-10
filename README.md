@@ -32,15 +32,15 @@ macOS 和 Linux 使用 `source .venv/bin/activate`。Windows 如果终端限制�
 
 ## 2. 建立素材工作区
 
-选一个独立目录，后续每条命令通过 `--workspace` 指向同一个目录。以下示例用相对路径 `../my-xhs-workspace`，也可以替换为你自己的绝对路径。
+默认工作区是 Skill 自带的 `assets/starter-library/`。下载后可直接选材。省略 `--workspace` 时，拍摄计划、审核包和新导入的素材都会写进这个目录。
 
 ```powershell
-python scripts/studio.py --workspace "../my-xhs-workspace" init --starter
+python scripts/studio.py init
 ```
 
-`--starter` 安装本仓库内置的 **325 张服装图、124 张场景图、141 张动作缩略图和 1 张虚构示例人物图**，同时安装对应的索引。动作缩略图可以直接参与选材。场景索引保留原照、修补空镜和合成视角的来源类型。使用 `--bg-source photo` 可按照片类筛选，照片类也包括修补空镜。
+内置工作区包含 **325 张服装图、124 张场景图、141 张动作缩略图和 1 张虚构示例人物图**以及配套索引。动作缩略图可直接参与选材。场景索引保留原照、修补空镜和合成视角的来源类型。使用 `--bg-source photo` 可按照片类筛选，照片类也包括修补空镜。
 
-计划完全使用自己的素材时，执行 `init` 即可。已有工作区里的索引若与内置版不同，初始化会提示冲突。使用新目录安装内置版，再按第 3 节入库。
+需要另建空工作区时，运行 `python scripts/studio.py --workspace "../my-xhs-workspace" init`。需要一份入门素材的独立副本时，在该命令末尾加 `--starter`。使用独立工作区后，后续命令都传同一个 `--workspace`。也可以通过环境变量 `XHS_MUSE_STUDIO_WORKSPACE` 指定常用工作区，命令行的 `--workspace` 优先。
 
 | 工作区中的目录 | 用途 |
 | --- | --- |
@@ -61,10 +61,10 @@ python scripts/studio.py --workspace "../my-xhs-workspace" init --starter
 ### 从单个文件或目录入库
 
 ```powershell
-python scripts/studio.py --workspace "../my-xhs-workspace" import-assets character "portrait.jpg" --title "人物 A"
-python scripts/studio.py --workspace "../my-xhs-workspace" import-assets wardrobe "./fashion" --category "连衣裙"
-python scripts/studio.py --workspace "../my-xhs-workspace" import-assets background "room.jpg" --category "室内" --lighting overcast --max-framing half --anchors "chair_seat,wall"
-python scripts/studio.py --workspace "../my-xhs-workspace" import-assets pose "./pose-photos"
+python scripts/studio.py import-assets character "portrait.jpg" --title "人物 A"
+python scripts/studio.py import-assets wardrobe "./fashion" --category "连衣裙"
+python scripts/studio.py import-assets background "room.jpg" --category "室内" --lighting overcast --max-framing half --anchors "chair_seat,wall"
+python scripts/studio.py import-assets pose "./pose-photos"
 ```
 
 路径相对于运行命令时的目录，也可传绝对路径。一次目录导入适合处理用途与参数相同的一批照片。背景的光线、景别和支点用实际可见条件填写。需要额外提供同一场景的光线原照时，可增加 `--lighting-reference "light.jpg"`。
@@ -74,9 +74,9 @@ python scripts/studio.py --workspace "../my-xhs-workspace" import-assets pose ".
 ### 导入 GitHub 仓库或压缩包
 
 ```powershell
-python scripts/studio.py --workspace "../my-xhs-workspace" import-pack "https://github.com/gzzyyy/xhs-muse-studio-assets" --subdir assets/refs
-python scripts/studio.py --workspace "../my-xhs-workspace" import-pack "./my-assets.zip"
-python scripts/studio.py --workspace "../my-xhs-workspace" import-pack "./my-assets.tar.gz" --subdir images --kind wardrobe --category "上衣"
+python scripts/studio.py import-pack "https://github.com/gzzyyy/xhs-muse-studio-assets" --subdir assets/refs
+python scripts/studio.py import-pack "./my-assets.zip"
+python scripts/studio.py import-pack "./my-assets.tar.gz" --subdir images --kind wardrobe --category "上衣"
 ```
 
 GitHub 地址使用公开仓库首页。可用 `--ref` 指定分支、标签或提交。目录名为 `characters/`、`wardrobe/`、`real_backgrounds/`、`pose_library/` 时可自动识别，其他结构用 `--subdir` 和 `--kind` 指定。该命令会为图片生成本地索引，保留配套标注的内置库请使用 `init --starter`。
@@ -84,9 +84,9 @@ GitHub 地址使用公开仓库首页。可用 `--ref` 指定分支、标签或�
 入库后可用以下命令检查。
 
 ```powershell
-python scripts/studio.py --workspace "../my-xhs-workspace" wardrobe-list --category "连衣裙"
-python scripts/studio.py --workspace "../my-xhs-workspace" bg-list --category "室内" --limit 10
-python scripts/studio.py --workspace "../my-xhs-workspace" pose-stats
+python scripts/studio.py wardrobe-list --category "连衣裙"
+python scripts/studio.py bg-list --category "室内" --limit 10
+python scripts/studio.py pose-stats
 ```
 
 更多素材目录、文件格式和参数见 [素材库说明](xhs-muse-studio/references/asset-library.md)。
@@ -98,7 +98,7 @@ python scripts/studio.py --workspace "../my-xhs-workspace" pose-stats
 ```powershell
 python -m pip install -r requirements-capture.txt
 python -m playwright install chromium
-python scripts/studio.py --workspace "../my-xhs-workspace" capture-link "<商品或笔记的分享链接>"
+python scripts/studio.py capture-link "<商品或笔记的分享链接>"
 ```
 
 也可直接把小红书笔记、商品短链、淘宝商品或整段分享文案发到对话。公开页可直接采集。多条分享文案可放在 UTF-8 文件中，通过 `--from-file shares.txt` 批量处理。需要先检查采集清单时加 `--links-only`。默认模式把淘宝商品图入服装库，小红书笔记和商品记录存到 `notes/`。
@@ -107,7 +107,7 @@ python scripts/studio.py --workspace "../my-xhs-workspace" capture-link "<商品
 
 ```powershell
 python scripts/studio.py capture-login taobao --save-session
-python scripts/studio.py --workspace "../my-xhs-workspace" capture-link --use-session "<分享链接>"
+python scripts/studio.py capture-link --use-session "<分享链接>"
 ```
 
 登录会话文件默认保存在用户主目录 `~/.xhs-muse-studio/sessions/`，只在本机复用。可见浏览器模式、指定会话文件和两种浏览器扩展见 [链接采集说明](xhs-muse-studio/references/capture-link.md)。
@@ -121,14 +121,14 @@ python scripts/studio.py --workspace "../my-xhs-workspace" capture-link --use-se
 用内置人物和素材从命令行开始时，运行以下命令。
 
 ```powershell
-python scripts/studio.py --workspace "../my-xhs-workspace" plan-shoot --character starter-character --outfit random --bg random --bg-category "室内" --bg-count 1 --poses-per-bg 3
+python scripts/studio.py plan-shoot --character starter-character --outfit random --bg random --bg-category "室内" --bg-count 1 --poses-per-bg 3
 ```
 
 从 `plan-shoot` 的输出复制 `plan_id`，查看人物、服装、场景和动作组合。选材确认后执行下面两步，并记下 `new` 输出的 `exp_id`。
 
 ```powershell
-python scripts/studio.py --workspace "../my-xhs-workspace" confirm-plan "<plan_id>"
-python scripts/studio.py --workspace "../my-xhs-workspace" new --plan "<plan_id>"
+python scripts/studio.py confirm-plan "<plan_id>"
+python scripts/studio.py new --plan "<plan_id>"
 ```
 
 实际生图用建包得到的参图顺序和英文提示词。首图检查脸、发型、服装和光影，后续动作以首图追加为连续性参考。默认输出 3:4 竖图。宿主没有图像工具时，可以把参图和提示词带到外部出图，再按第 6 节导回。 [口令手册](xhs-muse-studio/references/PROMPT_COMMANDS.md) · [生图流程](xhs-muse-studio/references/image-generation.md)
@@ -138,13 +138,13 @@ python scripts/studio.py --workspace "../my-xhs-workspace" new --plan "<plan_id>
 逐张登记成片。示例用了三张图片，并为每张保存实际使用的提示词。背影图在对应命令上加 `--back-view`。
 
 ```powershell
-python scripts/studio.py --workspace "../my-xhs-workspace" add-slide "<exp_id>" slide_01.png "./final/01.png" --prompt-file "./prompts/01.txt"
-python scripts/studio.py --workspace "../my-xhs-workspace" add-slide "<exp_id>" slide_02.png "./final/02.png" --prompt-file "./prompts/02.txt"
-python scripts/studio.py --workspace "../my-xhs-workspace" add-slide "<exp_id>" slide_03.png "./final/03.png" --prompt-file "./prompts/03.txt"
-python scripts/studio.py --workspace "../my-xhs-workspace" post-photo "<exp_id>" --preset subtle
-python scripts/studio.py --workspace "../my-xhs-workspace" auto-qa "<exp_id>"
-python scripts/studio.py --workspace "../my-xhs-workspace" save-copy "<exp_id>" "./copy.json"
-python scripts/studio.py --workspace "../my-xhs-workspace" finalize "<exp_id>"
+python scripts/studio.py add-slide "<exp_id>" slide_01.png "./final/01.png" --prompt-file "./prompts/01.txt"
+python scripts/studio.py add-slide "<exp_id>" slide_02.png "./final/02.png" --prompt-file "./prompts/02.txt"
+python scripts/studio.py add-slide "<exp_id>" slide_03.png "./final/03.png" --prompt-file "./prompts/03.txt"
+python scripts/studio.py post-photo "<exp_id>" --preset subtle
+python scripts/studio.py auto-qa "<exp_id>"
+python scripts/studio.py save-copy "<exp_id>" "./copy.json"
+python scripts/studio.py finalize "<exp_id>"
 ```
 
 让 Skill 根据实际成片写文案，并生成 `save-copy` 接受的 `copy.json`。通常包含三个标题候选、选中标题、正文、话题和 AI 生成声明。把 [默认文案规则](xhs-muse-studio/references/copy-rules.md) 复制为工作区根目录的 `copy-rules.md`，即可改写口吻、禁用词和话题范围。需要调整机器校验的字数时，可按同一文档创建 `copy-limits.json`。
@@ -176,7 +176,7 @@ xhs-muse-studio/assets/starter-library/
 
 ## 8. 常见问题
 
-- **找不到人物。** 使用本人工作区已导入的人物名称、素材路径，或在 `init --starter` 后使用 `starter-character`。
+- **找不到人物。** 默认工作区可直接使用 `starter-character`。自定义工作区可以使用已导入的人物名称或素材路径。
 - **只看到很少的动作。** 场景的物理支点和最大景别会过滤动作。检查背景的 `--anchors`、`--max-framing`，并确认自导动作已完成标注。
 - **浏览器打不开。** 检查 Playwright 和浏览器是否已安装。遇到登录或会话失效时，重新生成本机会话再跑。
 - **仓库有图却没有导入记录。** 检查 `--subdir` 与 `--kind`。想完整复用本仓库附带索引时，用 `init --starter` 初始化新工作区。
