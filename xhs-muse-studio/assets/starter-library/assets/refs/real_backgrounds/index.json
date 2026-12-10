@@ -1,0 +1,2549 @@
+{
+  "version": 1,
+  "locations": [
+    {
+      "id": "scene-001",
+      "category": "cafe_indoor",
+      "location": "室内 scene-001",
+      "views": [
+        {
+          "path": "cafe_indoor/view-001.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "通道深处亮面，右侧暖灯补光",
+          "source_type": "ai_generated",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-002",
+      "category": "cafe_indoor",
+      "location": "室内 scene-002",
+      "views": [
+        {
+          "path": "cafe_indoor/view-002.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "night",
+          "light_direction": "低照度室内灯，地面保留叶影",
+          "source_type": "ai_generated_view",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-003",
+      "category": "cafe_indoor",
+      "location": "室内 scene-003",
+      "views": [
+        {
+          "path": "cafe_indoor/view-003.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "night",
+          "light_direction": "暖色室内灯，拍摄时段未知",
+          "source_type": "ai_generated_view",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-004",
+      "category": "cafe_indoor",
+      "location": "室内 scene-004",
+      "views": [
+        {
+          "path": "cafe_indoor/view-004.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "拱窗侧后方日光",
+          "source_type": "ai_generated_view",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall",
+            "window_sill"
+          ],
+          "usage_count": 0
+        },
+        {
+          "path": "cafe_indoor/view-062.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "拱窗侧后方日光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall",
+            "window_sill"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-005",
+      "category": "cafe_indoor",
+      "location": "室内 scene-005",
+      "views": [
+        {
+          "path": "cafe_indoor/view-005.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "backlight",
+          "light_direction": "临街窗户为主光",
+          "source_type": "ai_generated_view",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall",
+            "window_sill"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-006",
+      "category": "cafe_indoor",
+      "location": "室内 scene-006",
+      "views": [
+        {
+          "path": "cafe_indoor/view-006.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "night",
+          "light_direction": "近处室内亮光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "mirror",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-007",
+      "category": "cafe_indoor",
+      "location": "室内 scene-007",
+      "views": [
+        {
+          "path": "cafe_indoor/view-007.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "暖色餐厅顶灯",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-008",
+      "category": "cafe_indoor",
+      "location": "室内 scene-008",
+      "views": [
+        {
+          "path": "cafe_indoor/view-008.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "night",
+          "light_direction": "室内暖光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-009",
+      "category": "cafe_indoor",
+      "location": "室内 scene-009",
+      "views": [
+        {
+          "path": "cafe_indoor/view-009.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "室内镜侧灯带与顶灯",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "mirror",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-010",
+      "category": "cafe_indoor",
+      "location": "室内 scene-010",
+      "views": [
+        {
+          "path": "cafe_indoor/view-010.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "吧台上缘暖灯",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-011",
+      "category": "cafe_indoor",
+      "location": "室内 scene-011",
+      "views": [
+        {
+          "path": "cafe_indoor/view-011.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "右侧桌面暖灯，拍摄时段未知",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "mirror",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-012",
+      "category": "cafe_indoor",
+      "location": "室内 scene-012",
+      "views": [
+        {
+          "path": "cafe_indoor/view-012.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "前侧柔光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-013",
+      "category": "cafe_indoor",
+      "location": "室内 scene-013",
+      "views": [
+        {
+          "path": "cafe_indoor/view-013.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "overcast",
+          "light_direction": "室内散射柔光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-014",
+      "category": "cafe_indoor",
+      "location": "室内 scene-014",
+      "views": [
+        {
+          "path": "cafe_indoor/view-014.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "床头暖光及室内灯光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-015",
+      "category": "cafe_indoor",
+      "location": "室内 scene-015",
+      "views": [
+        {
+          "path": "cafe_indoor/view-015.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "overcast",
+          "light_direction": "室内柔光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-016",
+      "category": "cafe_indoor",
+      "location": "室内 scene-016",
+      "views": [
+        {
+          "path": "cafe_indoor/view-016.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "overcast",
+          "light_direction": "室内柔光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-017",
+      "category": "cafe_indoor",
+      "location": "室内 scene-017",
+      "views": [
+        {
+          "path": "cafe_indoor/view-017.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "night",
+          "light_direction": "画面右侧暖灯",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall",
+            "window_sill"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-018",
+      "category": "cafe_indoor",
+      "location": "室内 scene-018",
+      "views": [
+        {
+          "path": "cafe_indoor/view-018.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "地脚灯与走廊尽头灯光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-019",
+      "category": "cafe_indoor",
+      "location": "室内 scene-019",
+      "views": [
+        {
+          "path": "cafe_indoor/view-019.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "左侧大窗冷光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall",
+            "window_sill"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-020",
+      "category": "cafe_indoor",
+      "location": "室内 scene-020",
+      "views": [
+        {
+          "path": "cafe_indoor/view-020.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "一侧窗光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-021",
+      "category": "cafe_indoor",
+      "location": "室内 scene-021",
+      "views": [
+        {
+          "path": "cafe_indoor/view-021.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "overcast",
+          "light_direction": "室内柔光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-022",
+      "category": "cafe_indoor",
+      "location": "室内 scene-022",
+      "views": [
+        {
+          "path": "cafe_indoor/view-022.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "暖色室内顶光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-023",
+      "category": "cafe_indoor",
+      "location": "室内 scene-023",
+      "views": [
+        {
+          "path": "cafe_indoor/view-023.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "墙面上方暖色灯",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-024",
+      "category": "cafe_indoor",
+      "location": "室内 scene-024",
+      "views": [
+        {
+          "path": "cafe_indoor/view-024.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "室内顶侧暖光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-025",
+      "category": "cafe_indoor",
+      "location": "室内 scene-025",
+      "views": [
+        {
+          "path": "cafe_indoor/view-025.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "暖色室内顶光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-026",
+      "category": "cafe_indoor",
+      "location": "室内 scene-026",
+      "views": [
+        {
+          "path": "cafe_indoor/view-026.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "室内镜侧灯带与顶灯",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "mirror",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-027",
+      "category": "cafe_indoor",
+      "location": "室内 scene-027",
+      "views": [
+        {
+          "path": "cafe_indoor/view-027.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "画面右侧窗光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall",
+            "window_sill"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-028",
+      "category": "cafe_indoor",
+      "location": "室内 scene-028",
+      "views": [
+        {
+          "path": "cafe_indoor/view-028.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "左后方窗光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall",
+            "window_sill"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-029",
+      "category": "cafe_indoor",
+      "location": "室内 scene-029",
+      "views": [
+        {
+          "path": "cafe_indoor/view-029.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "night",
+          "light_direction": "近处室内亮光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "mirror",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-030",
+      "category": "cafe_indoor",
+      "location": "室内 scene-030",
+      "views": [
+        {
+          "path": "cafe_indoor/view-030.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "背后大窗雪景漫射光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall",
+            "window_sill"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-031",
+      "category": "cafe_indoor",
+      "location": "室内 scene-031",
+      "views": [
+        {
+          "path": "cafe_indoor/view-031.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "顶灯和窗侧补光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-032",
+      "category": "cafe_indoor",
+      "location": "室内 scene-032",
+      "views": [
+        {
+          "path": "cafe_indoor/view-032.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "画面左侧窗光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing",
+            "wall",
+            "window_sill"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-033",
+      "category": "cafe_indoor",
+      "location": "室内 scene-033",
+      "views": [
+        {
+          "path": "cafe_indoor/view-033.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "overcast",
+          "light_direction": "室内柔光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-034",
+      "category": "cafe_indoor",
+      "location": "室内 scene-034",
+      "views": [
+        {
+          "path": "cafe_indoor/view-034.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "林景木窗逆光与室内暖灯",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall",
+            "window_sill"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-035",
+      "category": "cafe_indoor",
+      "location": "室内 scene-035",
+      "views": [
+        {
+          "path": "cafe_indoor/view-035.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "室内暖吊灯",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-036",
+      "category": "cafe_indoor",
+      "location": "室内 scene-036",
+      "views": [
+        {
+          "path": "cafe_indoor/view-036.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "地脚灯与走廊尽头灯光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-037",
+      "category": "cafe_indoor",
+      "location": "室内 scene-037",
+      "views": [
+        {
+          "path": "cafe_indoor/view-037.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "overcast",
+          "light_direction": "室内柔和侧光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-038",
+      "category": "cafe_indoor",
+      "location": "室内 scene-038",
+      "views": [
+        {
+          "path": "cafe_indoor/view-038.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "近处闪光与后方灯带",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-039",
+      "category": "cafe_indoor",
+      "location": "室内 scene-039",
+      "views": [
+        {
+          "path": "cafe_indoor/view-039.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "night",
+          "light_direction": "室内顶灯",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-040",
+      "category": "cafe_indoor",
+      "location": "室内 scene-040",
+      "views": [
+        {
+          "path": "cafe_indoor/view-040.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "上方暖灯与室内散射光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-041",
+      "category": "cafe_indoor",
+      "location": "室内 scene-041",
+      "views": [
+        {
+          "path": "cafe_indoor/view-041.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "night",
+          "light_direction": "室内顶灯",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-042",
+      "category": "cafe_indoor",
+      "location": "室内 scene-042",
+      "views": [
+        {
+          "path": "cafe_indoor/view-042.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "overcast",
+          "light_direction": "室内柔和侧光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-043",
+      "category": "cafe_indoor",
+      "location": "室内 scene-043",
+      "views": [
+        {
+          "path": "cafe_indoor/view-043.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "左后侧窗光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-044",
+      "category": "cafe_indoor",
+      "location": "室内 scene-044",
+      "views": [
+        {
+          "path": "cafe_indoor/view-044.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "画面右侧窗光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall",
+            "window_sill"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-045",
+      "category": "cafe_indoor",
+      "location": "室内 scene-045",
+      "views": [
+        {
+          "path": "cafe_indoor/view-045.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "night",
+          "light_direction": "顶部室内灯",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "mirror",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-046",
+      "category": "cafe_indoor",
+      "location": "室内 scene-046",
+      "views": [
+        {
+          "path": "cafe_indoor/view-046.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "overcast",
+          "light_direction": "影棚均匀柔光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-047",
+      "category": "cafe_indoor",
+      "location": "室内 scene-047",
+      "views": [
+        {
+          "path": "cafe_indoor/view-047.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "night",
+          "light_direction": "近处室内亮光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "mirror",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-048",
+      "category": "cafe_indoor",
+      "location": "室内 scene-048",
+      "views": [
+        {
+          "path": "cafe_indoor/view-048.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "室内顶侧暖光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-049",
+      "category": "cafe_indoor",
+      "location": "室内 scene-049",
+      "views": [
+        {
+          "path": "cafe_indoor/view-049.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "画面内暖灯",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-050",
+      "category": "cafe_indoor",
+      "location": "室内 scene-050",
+      "views": [
+        {
+          "path": "cafe_indoor/view-050.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "night",
+          "light_direction": "室内顶灯",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-051",
+      "category": "cafe_indoor",
+      "location": "室内 scene-051",
+      "views": [
+        {
+          "path": "cafe_indoor/view-051.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "backlight",
+          "light_direction": "右后侧窗光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-052",
+      "category": "cafe_indoor",
+      "location": "室内 scene-052",
+      "views": [
+        {
+          "path": "cafe_indoor/view-052.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "左后窗帘透光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-053",
+      "category": "cafe_indoor",
+      "location": "室内 scene-053",
+      "views": [
+        {
+          "path": "cafe_indoor/view-053.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "overcast",
+          "light_direction": "室内侧光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "mirror",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-054",
+      "category": "cafe_indoor",
+      "location": "室内 scene-054",
+      "views": [
+        {
+          "path": "cafe_indoor/view-054.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "night",
+          "light_direction": "室内暖灯与前侧补光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-055",
+      "category": "cafe_indoor",
+      "location": "室内 scene-055",
+      "views": [
+        {
+          "path": "cafe_indoor/view-055.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "overcast",
+          "light_direction": "室内柔和散射侧光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-056",
+      "category": "cafe_indoor",
+      "location": "室内 scene-056",
+      "views": [
+        {
+          "path": "cafe_indoor/view-056.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "backlight",
+          "light_direction": "侧面窗光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-057",
+      "category": "cafe_indoor",
+      "location": "室内 scene-057",
+      "views": [
+        {
+          "path": "cafe_indoor/view-057.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "上方暖灯与室内散射光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-058",
+      "category": "cafe_indoor",
+      "location": "室内 scene-058",
+      "views": [
+        {
+          "path": "cafe_indoor/view-058.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "背后大窗雪景漫射光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall",
+            "window_sill"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-059",
+      "category": "cafe_indoor",
+      "location": "室内 scene-059",
+      "views": [
+        {
+          "path": "cafe_indoor/view-059.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "night",
+          "light_direction": "顶部室内灯",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "mirror",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-060",
+      "category": "cafe_indoor",
+      "location": "室内 scene-060",
+      "views": [
+        {
+          "path": "cafe_indoor/view-060.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "室内暖吊灯",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-061",
+      "category": "cafe_indoor",
+      "location": "室内 scene-061",
+      "views": [
+        {
+          "path": "cafe_indoor/view-061.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "night",
+          "light_direction": "室内暖灯与前侧补光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-062",
+      "category": "cafe_indoor",
+      "location": "室内 scene-062",
+      "views": [
+        {
+          "path": "cafe_indoor/view-063.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "侧面室内灯",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-063",
+      "category": "cafe_indoor",
+      "location": "室内 scene-063",
+      "views": [
+        {
+          "path": "cafe_indoor/view-064.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "侧前方车库灯光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-064",
+      "category": "cafe_indoor",
+      "location": "室内 scene-064",
+      "views": [
+        {
+          "path": "cafe_indoor/view-065.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "床头暖光及室内灯光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-065",
+      "category": "cafe_indoor",
+      "location": "室内 scene-065",
+      "views": [
+        {
+          "path": "cafe_indoor/view-066.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "night",
+          "light_direction": "室内顶侧暖光",
+          "source_type": "photo_original_empty",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-066",
+      "category": "cafe_indoor",
+      "location": "室内 scene-066",
+      "views": [
+        {
+          "path": "cafe_indoor/view-067.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "侧窗日光与室内暖光",
+          "source_type": "photo_original_empty",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-067",
+      "category": "cafe_indoor",
+      "location": "室内 scene-067",
+      "views": [
+        {
+          "path": "cafe_indoor/view-068.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "落地窗侧后方日光",
+          "source_type": "photo_original_empty",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "table_edge",
+            "wall",
+            "window_sill"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-068",
+      "category": "campus",
+      "location": "校园 scene-068",
+      "views": [
+        {
+          "path": "campus/view-069.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "sunlight",
+          "light_direction": "斜上方树冠漏光",
+          "source_type": "ai_generated",
+          "anchors": [
+            "none"
+          ],
+          "usage_count": 0
+        },
+        {
+          "path": "campus/view-070.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "sunlight",
+          "light_direction": "斜上方树冠漏光",
+          "source_type": "ai_generated_view",
+          "anchors": [
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-069",
+      "category": "park_nature",
+      "location": "自然 scene-069",
+      "views": [
+        {
+          "path": "park_nature/view-071.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "sunset",
+          "light_direction": "江面一侧低位暖光",
+          "source_type": "ai_generated",
+          "anchors": [
+            "none",
+            "railing"
+          ],
+          "usage_count": 0
+        },
+        {
+          "path": "park_nature/view-072.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "sunset",
+          "light_direction": "江面一侧低位暖光",
+          "source_type": "ai_generated_view",
+          "anchors": [
+            "none",
+            "railing"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-070",
+      "category": "park_nature",
+      "location": "自然 scene-070",
+      "views": [
+        {
+          "path": "park_nature/view-073.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "sunlight",
+          "light_direction": "画面右上方斜向日光，经云层柔化",
+          "source_type": "ai_generated_view",
+          "anchors": [
+            "none",
+            "railing",
+            "wall"
+          ],
+          "usage_count": 0
+        },
+        {
+          "path": "park_nature/view-081.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "sunlight",
+          "light_direction": "画面右上方斜向日光，经云层柔化",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing",
+            "wall"
+          ],
+          "usage_count": 0
+        },
+        {
+          "path": "park_nature/view-103.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "sunlight",
+          "light_direction": "画面右上方斜向日光，经云层柔化",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-071",
+      "category": "park_nature",
+      "location": "自然 scene-071",
+      "views": [
+        {
+          "path": "park_nature/view-074.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "overcast",
+          "light_direction": "周围散射日光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-072",
+      "category": "park_nature",
+      "location": "自然 scene-072",
+      "views": [
+        {
+          "path": "park_nature/view-075.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "sunset",
+          "light_direction": "海面方向低位夕阳与前向补光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-073",
+      "category": "park_nature",
+      "location": "自然 scene-073",
+      "views": [
+        {
+          "path": "park_nature/view-076.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "sunlight",
+          "light_direction": "一侧低位日光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-074",
+      "category": "park_nature",
+      "location": "自然 scene-074",
+      "views": [
+        {
+          "path": "park_nature/view-077.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "night",
+          "light_direction": "篝火暖光为主",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-075",
+      "category": "park_nature",
+      "location": "自然 scene-075",
+      "views": [
+        {
+          "path": "park_nature/view-078.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "sunlight",
+          "light_direction": "晴天侧上方日光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-076",
+      "category": "park_nature",
+      "location": "自然 scene-076",
+      "views": [
+        {
+          "path": "park_nature/view-079.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "sunlight",
+          "light_direction": "高位晴天日照",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-077",
+      "category": "park_nature",
+      "location": "自然 scene-077",
+      "views": [
+        {
+          "path": "park_nature/view-080.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "backlight",
+          "light_direction": "背景天空与树荫侧后光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-078",
+      "category": "park_nature",
+      "location": "自然 scene-078",
+      "views": [
+        {
+          "path": "park_nature/view-082.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "sunlight",
+          "light_direction": "海滩上方日光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-079",
+      "category": "park_nature",
+      "location": "自然 scene-079",
+      "views": [
+        {
+          "path": "park_nature/view-083.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "sunlight",
+          "light_direction": "高位晴天日照",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-080",
+      "category": "park_nature",
+      "location": "自然 scene-080",
+      "views": [
+        {
+          "path": "park_nature/view-084.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "sunset",
+          "light_direction": "湖上暮光，近处原有补光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-081",
+      "category": "park_nature",
+      "location": "自然 scene-081",
+      "views": [
+        {
+          "path": "park_nature/view-085.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "sunlight",
+          "light_direction": "侧上方直射，地面有长影",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-082",
+      "category": "park_nature",
+      "location": "自然 scene-082",
+      "views": [
+        {
+          "path": "park_nature/view-086.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "sunlight",
+          "light_direction": "开阔晴天日照",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-083",
+      "category": "park_nature",
+      "location": "自然 scene-083",
+      "views": [
+        {
+          "path": "park_nature/view-087.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "sunset",
+          "light_direction": "侧后方低位暖光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "table_edge"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-084",
+      "category": "park_nature",
+      "location": "自然 scene-084",
+      "views": [
+        {
+          "path": "park_nature/view-088.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "sunlight",
+          "light_direction": "画面左侧日照",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-085",
+      "category": "park_nature",
+      "location": "自然 scene-085",
+      "views": [
+        {
+          "path": "park_nature/view-089.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "night",
+          "light_direction": "附近近轴光与远处城市灯",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-086",
+      "category": "park_nature",
+      "location": "自然 scene-086",
+      "views": [
+        {
+          "path": "park_nature/view-090.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "overcast",
+          "light_direction": "树荫里散射日光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-087",
+      "category": "park_nature",
+      "location": "自然 scene-087",
+      "views": [
+        {
+          "path": "park_nature/view-091.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "亭外庭院自然光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-088",
+      "category": "park_nature",
+      "location": "自然 scene-088",
+      "views": [
+        {
+          "path": "park_nature/view-092.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "sunlight",
+          "light_direction": "晴天侧上方光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-089",
+      "category": "park_nature",
+      "location": "自然 scene-089",
+      "views": [
+        {
+          "path": "park_nature/view-093.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "sunlight",
+          "light_direction": "海滩上方日光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-090",
+      "category": "park_nature",
+      "location": "自然 scene-090",
+      "views": [
+        {
+          "path": "park_nature/view-094.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "sunlight",
+          "light_direction": "晴天侧上方光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-091",
+      "category": "park_nature",
+      "location": "自然 scene-091",
+      "views": [
+        {
+          "path": "park_nature/view-095.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "sunset",
+          "light_direction": "树后逆向低位暖光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing",
+            "table_edge"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-092",
+      "category": "park_nature",
+      "location": "自然 scene-092",
+      "views": [
+        {
+          "path": "park_nature/view-096.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "sunlight",
+          "light_direction": "开阔雪地日照",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-093",
+      "category": "park_nature",
+      "location": "自然 scene-093",
+      "views": [
+        {
+          "path": "park_nature/view-097.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "sunlight",
+          "light_direction": "晴天侧上方日光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-094",
+      "category": "park_nature",
+      "location": "自然 scene-094",
+      "views": [
+        {
+          "path": "park_nature/view-098.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "湖面侧后方逆光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-095",
+      "category": "park_nature",
+      "location": "自然 scene-095",
+      "views": [
+        {
+          "path": "park_nature/view-099.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "night",
+          "light_direction": "附近近轴光与远处城市灯",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-096",
+      "category": "park_nature",
+      "location": "自然 scene-096",
+      "views": [
+        {
+          "path": "park_nature/view-100.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "overcast",
+          "light_direction": "树荫里漫射日光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-097",
+      "category": "park_nature",
+      "location": "自然 scene-097",
+      "views": [
+        {
+          "path": "park_nature/view-101.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "sunset",
+          "light_direction": "低位天光与前向补光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-098",
+      "category": "park_nature",
+      "location": "自然 scene-098",
+      "views": [
+        {
+          "path": "park_nature/view-102.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "sunlight",
+          "light_direction": "开阔晴天日照",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-099",
+      "category": "park_nature",
+      "location": "自然 scene-099",
+      "views": [
+        {
+          "path": "park_nature/view-104.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "sunset",
+          "light_direction": "湖面后方暮光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-100",
+      "category": "park_nature",
+      "location": "自然 scene-100",
+      "views": [
+        {
+          "path": "park_nature/view-105.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "sunset",
+          "light_direction": "偏左低位逆光",
+          "source_type": "photo_original_empty",
+          "anchors": [
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-101",
+      "category": "park_nature",
+      "location": "自然 scene-101",
+      "views": [
+        {
+          "path": "park_nature/view-106.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "sunlight",
+          "light_direction": "高位晴天日照",
+          "source_type": "photo_original_empty",
+          "anchors": [
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-102",
+      "category": "park_nature",
+      "location": "自然 scene-102",
+      "views": [
+        {
+          "path": "park_nature/view-107.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "sunlight",
+          "light_direction": "海滩上方日光",
+          "source_type": "photo_original_empty",
+          "anchors": [
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-103",
+      "category": "park_nature",
+      "location": "自然 scene-103",
+      "views": [
+        {
+          "path": "park_nature/view-108.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "sunset",
+          "light_direction": "地平线低位暖光",
+          "source_type": "photo_original_empty",
+          "anchors": [
+            "none",
+            "railing",
+            "table_edge"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-104",
+      "category": "park_nature",
+      "location": "自然 scene-104",
+      "views": [
+        {
+          "path": "park_nature/view-109.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "sunlight",
+          "light_direction": "上方日光与水面反光",
+          "source_type": "photo_original_empty",
+          "anchors": [
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-105",
+      "category": "street_city",
+      "location": "街景 scene-105",
+      "views": [
+        {
+          "path": "street_city/view-110.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "sunlight",
+          "light_direction": "街道侧上方日光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-106",
+      "category": "street_city",
+      "location": "街景 scene-106",
+      "views": [
+        {
+          "path": "street_city/view-111.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "overcast",
+          "light_direction": "正侧方自然散射光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-107",
+      "category": "street_city",
+      "location": "街景 scene-107",
+      "views": [
+        {
+          "path": "street_city/view-112.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "overcast",
+          "light_direction": "天空散光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-108",
+      "category": "street_city",
+      "location": "街景 scene-108",
+      "views": [
+        {
+          "path": "street_city/view-113.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "overcast",
+          "light_direction": "天空散光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-109",
+      "category": "street_city",
+      "location": "街景 scene-109",
+      "views": [
+        {
+          "path": "street_city/view-114.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "overcast",
+          "light_direction": "正前方日间散射光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-110",
+      "category": "street_city",
+      "location": "街景 scene-110",
+      "views": [
+        {
+          "path": "street_city/view-115.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "night",
+          "light_direction": "正面闪光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none",
+            "steps"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-111",
+      "category": "street_city",
+      "location": "街景 scene-111",
+      "views": [
+        {
+          "path": "street_city/view-116.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "overcast",
+          "light_direction": "左侧漫射天光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing",
+            "table_edge"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-112",
+      "category": "street_city",
+      "location": "街景 scene-112",
+      "views": [
+        {
+          "path": "street_city/view-117.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "overcast",
+          "light_direction": "天空散光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-113",
+      "category": "street_city",
+      "location": "街景 scene-113",
+      "views": [
+        {
+          "path": "street_city/view-118.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "sunlight",
+          "light_direction": "侧前方自然光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "railing"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-114",
+      "category": "street_city",
+      "location": "街景 scene-114",
+      "views": [
+        {
+          "path": "street_city/view-119.jpg",
+          "framing": "seat",
+          "max_framing": "full",
+          "lighting": "overcast",
+          "light_direction": "上方漫射天光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "chair_seat",
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-115",
+      "category": "street_city",
+      "location": "街景 scene-115",
+      "views": [
+        {
+          "path": "street_city/view-120.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "sunlight",
+          "light_direction": "街道侧上方日光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall",
+            "window_sill"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-116",
+      "category": "street_city",
+      "location": "街景 scene-116",
+      "views": [
+        {
+          "path": "street_city/view-121.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "backlight",
+          "light_direction": "后方强自然光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-117",
+      "category": "street_city",
+      "location": "街景 scene-117",
+      "views": [
+        {
+          "path": "street_city/view-122.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "overcast",
+          "light_direction": "左前方日间散射光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-118",
+      "category": "street_city",
+      "location": "街景 scene-118",
+      "views": [
+        {
+          "path": "street_city/view-123.jpg",
+          "framing": "half",
+          "max_framing": "half",
+          "lighting": "sunlight",
+          "light_direction": "街道侧上方日光",
+          "source_type": "photo_ai_inpainted",
+          "anchors": [
+            "none",
+            "wall"
+          ],
+          "usage_count": 0
+        }
+      ]
+    },
+    {
+      "id": "scene-119",
+      "category": "street_city",
+      "location": "街景 scene-119",
+      "views": [
+        {
+          "path": "street_city/view-124.jpg",
+          "framing": "full",
+          "max_framing": "full",
+          "lighting": "sunset",
+          "light_direction": "远处地平线残余日光",
+          "source_type": "photo_original_empty",
+          "anchors": [
+            "none",
+            "table_edge"
+          ],
+          "usage_count": 0
+        }
+      ]
+    }
+  ]
+}

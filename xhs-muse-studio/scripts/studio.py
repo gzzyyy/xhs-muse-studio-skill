@@ -23,22 +23,23 @@ def initialize(args):
         (REFS / directory).mkdir(parents=True, exist_ok=True)
     REVIEW.mkdir(parents=True, exist_ok=True)
     seeded = []
-    if args.demo:
-        demo = SKILL_DIR / "assets" / "demo"
+    if args.demo or args.starter:
+        library = SKILL_DIR / "assets" / ("starter-library" if args.starter else "demo")
         pending = []
-        for source in sorted(path for path in demo.rglob("*") if path.is_file()):
-            relative = source.relative_to(demo)
+        for source in sorted(path for path in library.rglob("*") if path.is_file()):
+            relative = source.relative_to(library)
             target = WORKSPACE / relative
             if target.exists():
                 if target.read_bytes() != source.read_bytes():
-                    raise ValueError(f"工作区已有不同的素材或索引：{target}。请用单独的工作区演练。")
+                    raise ValueError(f"工作区已有不同的素材或索引：{target}。请使用新的工作区初始化。")
                 continue
             pending.append((source, target, relative))
         for source, target, relative in pending:
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(source, target)
             seeded.append(relative.as_posix())
-    return {"ok": True, "workspace": str(WORKSPACE), "demo_files_installed": seeded}
+    return {"ok": True, "workspace": str(WORKSPACE), "demo_files_installed": seeded if args.demo else [],
+            "starter_files_installed": seeded if args.starter else []}
 
 
 def plan_shoot(args):
@@ -377,7 +378,9 @@ def create_parser():
         sub.set_defaults(handler=handler)
         return sub
 
-    route("init", initialize).add_argument("--demo", action="store_true")
+    seed_library = route("init", initialize).add_mutually_exclusive_group()
+    seed_library.add_argument("--demo", action="store_true")
+    seed_library.add_argument("--starter", action="store_true")
     plan = route("plan-shoot", plan_shoot)
     plan.add_argument("--character", default="")
     plan.add_argument("--outfit", default="random")

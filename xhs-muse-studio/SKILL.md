@@ -7,6 +7,8 @@ description: Use for Xiaohongshu image carousel creation, prompt command 1A or b
 
 用用户指定的素材工作区管理人物、服装、场景、动作。生图交付为本地 3:4 图文审核包。
 
+新工作区可运行 `init --starter` 安装自带的服装、场景、动作和虚构人物参图。已有素材库时传入其 `--workspace`。
+
 | 用户请求 | 加载的说明 |
 |---|---|
 | 口令 1A、盲盒连拍、指定穿搭或定格换装 | [口令手册](references/PROMPT_COMMANDS.md) 和 [生图流程](references/image-generation.md) |
