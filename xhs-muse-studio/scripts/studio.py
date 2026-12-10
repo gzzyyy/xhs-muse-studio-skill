@@ -23,8 +23,8 @@ def initialize(args):
         (REFS / directory).mkdir(parents=True, exist_ok=True)
     REVIEW.mkdir(parents=True, exist_ok=True)
     seeded = []
-    if args.demo or args.starter:
-        library = SKILL_DIR / "assets" / ("starter-library" if args.starter else "demo")
+    if args.starter:
+        library = SKILL_DIR / "assets" / "starter-library"
         pending = []
         for source in sorted(path for path in library.rglob("*") if path.is_file()):
             relative = source.relative_to(library)
@@ -38,8 +38,7 @@ def initialize(args):
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(source, target)
             seeded.append(relative.as_posix())
-    return {"ok": True, "workspace": str(WORKSPACE), "demo_files_installed": seeded if args.demo else [],
-            "starter_files_installed": seeded if args.starter else []}
+    return {"ok": True, "workspace": str(WORKSPACE), "starter_files_installed": seeded}
 
 
 def plan_shoot(args):
@@ -378,9 +377,7 @@ def create_parser():
         sub.set_defaults(handler=handler)
         return sub
 
-    seed_library = route("init", initialize).add_mutually_exclusive_group()
-    seed_library.add_argument("--demo", action="store_true")
-    seed_library.add_argument("--starter", action="store_true")
+    route("init", initialize).add_argument("--starter", action="store_true")
     plan = route("plan-shoot", plan_shoot)
     plan.add_argument("--character", default="")
     plan.add_argument("--outfit", default="random")
